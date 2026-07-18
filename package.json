@@ -1,0 +1,14 @@
+{
+  "name": "tailscale2pinokio",
+  "version": "1.0.0",
+  "description": "Expose Pinokio and its running apps through persistent Tailscale HTTPS URLs.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test server.test.js"
+  }
+}

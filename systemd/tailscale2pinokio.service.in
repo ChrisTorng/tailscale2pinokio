@@ -1,0 +1,15 @@
+[Unit]
+Description=Tailscale HTTPS gateway for Pinokio
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=@ENV_FILE@
+ExecStart="@NODE_BIN@" "@INSTALL_DIR@/server.js"
+WorkingDirectory=@INSTALL_DIR@
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

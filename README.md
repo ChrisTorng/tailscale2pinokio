@@ -1,5 +1,9 @@
 # tailscale2pinokio
 
+![Project preview](docs/project-preview.webp)
+
+Actual isolated gateway test with simulated Pinokio apps; no real Tailscale settings were changed.
+
 Expose Pinokio and its running web apps on your private tailnet through Tailscale HTTPS. The service discovers running apps, creates owned Serve mappings, rewrites local-only links and removes mappings after apps stop.
 
 ## Install
